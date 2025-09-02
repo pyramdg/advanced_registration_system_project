@@ -1,0 +1,20 @@
+<div class='container'>
+    <h1>Listagem de usuarios</h1>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">id</th>
+                <th scope="col">nome</th>
+                <th scope="col">idade</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for usuario in usuarios %}
+            <tr>
+                <th>{{ usuario.id_usuario}}</th>
+                <td>{{ usuario.nome }}</td>
+                <td>{{ usuario.idade }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
